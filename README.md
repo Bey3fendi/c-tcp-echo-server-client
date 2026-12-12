@@ -17,6 +17,9 @@ gcc -Wall -o tcp_echo_client tcp_echo_client.c
 
 ## Run
 
+The client connects to a hardcoded server address (`inet_pton` call in `tcp_echo_client.c`). Change it to the server's IP, or to `127.0.0.1` when both run on the same machine.
+
+
 In one terminal:
 
 ```sh
