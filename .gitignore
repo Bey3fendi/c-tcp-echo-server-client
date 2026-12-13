@@ -1,3 +1,5 @@
 tcp_echo_server
 tcp_echo_client
 *.o
+udp_echo_server
+udp_echo_client
