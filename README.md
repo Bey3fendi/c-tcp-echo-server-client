@@ -43,6 +43,16 @@ Because the client called `connect()`, the kernel reports the ICMP "port unreach
 reply to it, and `recvfrom()` fails with `ECONNREFUSED` (errno 111). If the datagram
 is lost somewhere on the network instead, no error comes back and the client blocks in `recvfrom()`.
 
+## Call flow
+
+### TCP
+
+![TCP client and server call flow: socket, bind, listen, accept, three-way handshake, send/recv, close](TCP.png)
+
+### UDP
+
+![UDP client and server call flow: socket, bind, sendto/recvfrom datagrams, close, with no handshake](UDP.png)
+
 ## Differences between TCP and UDP
 
 ### Protocol
